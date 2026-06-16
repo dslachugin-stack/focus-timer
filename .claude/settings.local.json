@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(cd \"C:\\\\Users\\\\Lenovo\\\\Claude CODE\\\\focus-timer\"; python timer.py --help 2>&1; echo \"exit: $LASTEXITCODE\")",
+      "PowerShell(& \"C:\\\\Users\\\\Lenovo\\\\AppData\\\\Local\\\\Python\\\\bin\\\\python.exe\" -c \"import ast, sys; ast.parse\\(open\\(r'C:\\\\Users\\\\Lenovo\\\\Claude CODE\\\\focus-timer\\\\timer.py'\\).read\\(\\)\\); print\\('���⠪�� OK'\\)\")",
+      "Bash(gh auth *)",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}
