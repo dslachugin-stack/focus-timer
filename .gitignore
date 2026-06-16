@@ -1,0 +1,11 @@
+# Лог сессий (локальные данные)
+focus-timer/сессии.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
